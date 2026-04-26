@@ -1,0 +1,23 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://tekup.com/temperature"
+           targetNamespace="http://tekup.com/temperature"
+           elementFormDefault="qualified">
+
+  <xs:element name="TemperatureRequest">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="operation" type="xs:string"/>
+        <xs:element name="value" type="xs:float"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="TemperatureResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="result" type="xs:float"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
